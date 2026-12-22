@@ -1,86 +1,86 @@
 [
     {
+        "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+        "summary": "Congress sent three chip export control bills to the president. The House voted 331-0 to pass the bipartisan legislative package. The bills include the AI OVERWATCH Act, the MATCH Act, and the Chip act.",
+        "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "category": "TECH",
+        "date": "Dec 22 \u2022 05:44 AM"
+    },
+    {
         "headline": "Congress approves warrantless surveillance \u2014 but swears change is coming",
-        "summary": "Congress reauthorized Section 702 of the FISA spying authority. The Senate passed the controversial bill in a 73-25 vote. President Trump is expected to sign the measure.",
+        "summary": "Congress successfully reauthorized Section 702 of the Foreign Intelligence Surveillance Act. The Senate passed the controversial spying extension with a 73-25 vote. The authority allows intercepting foreign communications without a warrant.",
         "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
         "category": "TECH",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
     },
     {
         "headline": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-        "summary": "The new Linux 7.4 kernel update brings enhanced AMD GPU capabilities. Users gain higher resolutions and refresh rates over HDMI 2.1. Updates include VRR and Auto Low Latency Mode support.",
+        "summary": "The Linux 7.4 kernel update brings enhanced resolutions and refresh rates over HDMI 2.1. AMD's open-source GPU driver now includes VRR and Auto Low Latency Mode. This builds upon HDMI 2.1 Fixed Rate Link support introduced in Linux 7.2.",
         "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
         "category": "TECH",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
     },
     {
         "headline": "The final images from NASA\u2019s Mars Odyssey orbiter include the crater Curiosity explored",
-        "summary": "NASA's Odyssey orbiter concludes its mission after 25 years in space. The spacecraft captured over 1.5 million images of the Red Planet. Final black-and-white shots feature the famous Gale Crater.",
+        "summary": "NASA shared final images from the Odyssey orbiter after 25 years of service. The spacecraft captured over 1.5 million images before its mission ended. Final photos feature landmarks like the Gale Crater explored by Curiosity.",
         "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
         "category": "TECH",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
     },
     {
-        "headline": "Anthropic debuts new models with controversial restrictions on AI research",
-        "summary": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 for professional tasks. The models are designed for everyday coding and office productivity. Anthropic is controversially restricting the models from aiding certain AI research.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-        "category": "TECH",
-        "date": "Dec 21 \u2022 10:51 PM"
-    },
-    {
-        "headline": "Avengers: Doomsday Marketing Confirms Spoilery Fates of Various Marvel Heroes and Gives Hope for the Return of a Dead Character",
-        "summary": "Avengers: Doomsday heavily shook up the MCU status quo. Official social media accounts have begun clarifying character fates. Fans are given new hope regarding a deceased fan-favorite hero.",
-        "link": "https://www.ign.com/articles/avengers-doomsday-marketing-confirms-spoilery-fates-of-various-marvel-heroes-and-gives-hope-for-the-return-of-a-dead-character",
+        "headline": "Avengers: Doomsday Is Getting All Kinds of Fan-Made Deleted Scenes Thanks to AI Slop Videos",
+        "summary": "Fans are using AI tools to create fictional deleted scenes for Avengers: Doomsday. The trend attempts to fill in perceived gaps left on the cutting room floor. These AI-generated videos have flooded social media platforms.",
+        "link": "https://www.ign.com/articles/avengers-doomsday-is-getting-all-kinds-of-fan-made-deleted-scenes-thanks-to-ai-slop videos",
         "category": "GAMING",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
     },
     {
-        "headline": "Avengers: Doomsday Has Awakened Gambit x Shang-Chi Shippers, and Channing Tatum and Simu Liu Are Leaning Into It",
-        "summary": "A brand new shipping pairing has emerged from Avengers: Doomsday. Fans have started pairing Gambit and Shang-Chi together online. Actors Channing Tatum and Simu Liu are actively embracing the trend.",
-        "link": "https://www.ign.com/articles/avengers-doomsday-has-awakened-gambit-x-shang-chi-shippers-and-channing-tatum-and-simu-liu-are-leaning-into-it",
+        "headline": "'I Don't Want to Be Harry Again' \u2014 Daniel Radcliffe Has No 'Desire' to Return in The Cursed Child Broadway Play",
+        "summary": "Daniel Radcliffe officially stated he is done playing the iconic wizard Harry Potter. The actor confirmed he has no interest in joining The Cursed Child on Broadway. He expressed complete satisfaction with leaving the role in the past.",
+        "link": "https://www.ign.com/articles/i-dont-want-to-be-harry-again-daniel-radcliffe-has-no-desire-to-return-in-the-cursed-child-broadway-play",
         "category": "GAMING",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
     },
     {
-        "headline": "PlayStation Deletes Nostalgic Christmas Tweet After Backlash Over Physical Games",
-        "summary": "PlayStation's German division posted a nostalgic holiday message. The tweet immediately sparked intense backlash regarding physical game preservation. The post was quickly deleted by the company.",
-        "link": "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games",
+        "headline": "Disney Doesn\u2019t Want the Public to Know Exactly How Much Avengers: Doomsday Cost to Make",
+        "summary": "Avengers: Doomsday ranks among the highest-grossing potential blockbusters in history. Disney is keeping the exact production budget tightly under wraps. Financial transparency regarding the film's total costs remains unavailable.",
+        "link": "https://www.ign.com/articles/disney-doesnt-want-the-public-to-know-exactly-how-much-avengers-doomsday-cost-to-make",
         "category": "GAMING",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
     },
     {
-        "headline": "Avengers: Doomsday Social Media Trend Has People Yelling Out Fake Spoilers in Movie Theaters",
-        "summary": "Avengers: Doomsday has triggered a disruptive new social media trend. Pranksters are entering packed movie theaters specifically to shout fake spoilers. The viral behavior is frustrating audiences worldwide.",
-        "link": "https://www.ign.com/articles/avengers-doomsday-social-media-trend-has-people-yelling-out-fake-spoilers-in-movie-theaters",
+        "headline": "Avengers: Doomsday Is Being Picked Apart for Plot Holes by Marvel Fans",
+        "summary": "The latest Avengers film has sparked intense debate among Marvel enthusiasts. Fans are fiercely analyzing the narrative for supposed plot holes. The movie has proven to be quite divisive within the fandom community.",
+        "link": "https://www.ign.com/articles/avengers-doomsday-is-being-picked-apart-for-plot-holes-by-marvel-fans",
         "category": "GAMING",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
+    },
+    {
+        "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "The US implemented new export restrictions following a major security scandal. The European Commission publicly criticized the new legislative measures. Officials argue the restrictions conflict with shared economic security goals.",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "category": "GENERAL",
+        "date": "Dec 22 \u2022 05:44 AM"
     },
     {
         "headline": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
-        "summary": "Philip Young received a minimum 25-year prison sentence. He was convicted of drugging and raping his ex-wife, Joanne. Four other men were also jailed for their roles in the crimes.",
+        "summary": "Philip Young received a minimum 25-year prison sentence for drugging and raping his ex-wife. A judge praised Joanne Young as a hero for her bravery during the trial. Four other men were also jailed for their involvement in the crimes.",
         "link": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
     },
     {
         "headline": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
-        "summary": "Joanne Young delivered an empowering public statement outside court. Her abuser ex-husband and four accomplices were recently sentenced. She emphasized resilience and survival after enduring horrific abuse.",
+        "summary": "Joanne Young delivered an empowering speech outside the courtroom after the verdict. Her ex-husband and four co-conspirators were sentenced for horrific abuse. She offered a message of hope and survival for other victims.",
         "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
     },
     {
-        "headline": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-        "summary": "Andrew Mountbatten-Windsor testified regarding a scary security incident. He stated a man rushing his car appeared to be a hostile threat. The accused individual, Alex Jenkinson, denies all charges.",
-        "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+        "headline": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+        "summary": "A BBC investigation revealed systemic healthcare staffing issues across England. Vital routine baby checks are frequently skipped by certified health visitors. Less qualified staff are increasingly handling these critical early childhood assessments.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 21 \u2022 10:51 PM"
-    },
-    {
-        "headline": "Listen: Andrew heard in background of 'hostile threat' 999 call",
-        "summary": "Audio from an emergency 999 call has been released to the public. Security personnel describe a dangerous threat near the Sandringham Estate. Andrew Mountbatten-Windsor can be heard in the background of the call.",
-        "link": "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo?at_medium=RSS&at_campaign=rss",
-        "category": "GENERAL",
-        "date": "Dec 21 \u2022 10:51 PM"
+        "date": "Dec 22 \u2022 05:44 AM"
     }
 ]
