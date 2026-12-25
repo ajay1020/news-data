@@ -1,86 +1,86 @@
 [
     {
+        "headline": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
+        "summary": "Instagram head Adam Mosseri shared an elaborate cocktail recipe online. The drink uses premium ingredients costing around $300. Reviewers admit the resulting cocktail is surprisingly delicious.",
+        "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "category": "TECH",
+        "date": "Dec 25 \u2022 01:09 PM"
+    },
+    {
+        "headline": "Jensen Huang and the dark side of the founder myth",
+        "summary": "Nvidia's leadership choices highlight risks in the tech founder mythos. Jensen Huang's return reveals deep-seated corporate dependencies. The move has sparked debates about board oversight and leadership succession.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "category": "TECH",
+        "date": "Dec 25 \u2022 01:09 PM"
+    },
+    {
+        "headline": "Volkswagen is the canary in China\u2019s automotive coal mine",
+        "summary": "Volkswagen Group is facing a severe financial and operational crisis. The German auto giant reported a staggering $6.5 billion quarterly loss. The situation highlights mounting pressures from the Chinese EV market.",
+        "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "category": "TECH",
+        "date": "Dec 25 \u2022 01:09 PM"
+    },
+    {
         "headline": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
-        "summary": "The troubled AI hardware receives a major software update called OS3. The new agentic operating system aims to fix poor initial reception. The update follows previous desktop rollouts in September.",
+        "summary": "The Rabbit R1 AI gadget is receiving a major software update. The new OS3 introduces an advanced agentic operating system. This update aims to rescue the poorly received hardware.",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
         "category": "TECH",
-        "date": "Dec 25 \u2022 04:58 AM"
+        "date": "Dec 25 \u2022 01:09 PM"
     },
     {
-        "headline": "Aqara\u2019s feature-rich smart thermostat is 25 percent off for today only",
-        "summary": "The Thermostat Hub W200 helps cut winter energy costs. It is currently discounted to its all-time low of $119.99 on Amazon. The special deal is valid through the end of today only.",
-        "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-        "category": "TECH",
-        "date": "Dec 25 \u2022 04:58 AM"
-    },
-    {
-        "headline": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
-        "summary": "An unredacted court filing reveals internal Meta discussions about AI risks. Employees admitted models benefit from publisher content without sharing profits. The quotes emerged from a copyright lawsuit with Entrepreneur magazine.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-        "category": "TECH",
-        "date": "Dec 25 \u2022 04:58 AM"
-    },
-    {
-        "headline": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-        "summary": "Last-minute shoppers can bypass shipping delays with digital presents. Options range from online subscriptions to virtual cards. These gifts require no physical delivery or mall crowds.",
-        "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-        "category": "TECH",
-        "date": "Dec 25 \u2022 04:58 AM"
+        "headline": "Harry Potter and the Philosopher\u2019s Stone Episodes 1 & 2 Recap and Review",
+        "summary": "HBO's new series blends book-faithful reverence with fresh scenes. The first two episodes are now streaming on HBO Max. Critics have delivered their initial thoughts on the adaptation.",
+        "link": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
+        "category": "GAMING",
+        "date": "Dec 25 \u2022 01:09 PM"
     },
     {
         "headline": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
-        "summary": "Directors Joe and Anthony Russo are keeping fans guessing. Avengers: Doomsday left several major MCU character fates ambiguous. Online discussions and theories are rapidly growing.",
+        "summary": "Directors the Russo Brothers are addressing fan theories online. Avengers: Doomsday left several major MCU character fates ambiguous. The ambiguous endings have sparked intense online speculation.",
         "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
         "category": "GAMING",
-        "date": "Dec 25 \u2022 04:58 AM"
+        "date": "Dec 25 \u2022 01:09 PM"
     },
     {
         "headline": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
-        "summary": "The Russo brothers revealed they have background details on Doctor Doom. An off-screen explanation exists for a key failed experiment. Fans expressed frustration that the context was cut from the film.",
+        "summary": "Joe and Anthony Russo revealed background details for a key plot point. An off-screen explanation exists for Doctor Doom's failed experiment. Fans expressed frustration that the context wasn't included in the film.",
         "link": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
         "category": "GAMING",
-        "date": "Dec 25 \u2022 04:58 AM"
+        "date": "Dec 25 \u2022 01:09 PM"
     },
     {
         "headline": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
-        "summary": "Major streaming services have quietly axed a wave of television shows. Titles like Sugar, Dark Matter, and Citadel are among the casualties. The unexpected cancellations span several prominent networks.",
+        "summary": "Major streaming services have quietly axed a wave of television shows. Series like Sugar, Dark Matter, and Citadel have been canceled. The cancellations mark a sharp contraction in streaming budgets.",
         "link": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
         "category": "GAMING",
-        "date": "Dec 25 \u2022 04:58 AM"
+        "date": "Dec 25 \u2022 01:09 PM"
     },
     {
-        "headline": "Save 20% on Select eGift Cards for the Perfect Last-Minute Gift",
-        "summary": "Shoppers can secure last-minute holiday deals on digital cards. Discounts are available for brands like DoorDash, Starbucks, and Nintendo. The eGift cards offer a quick and easy gifting solution.",
-        "link": "https://www.ign.com/articles/egift-card-deals-december-2026",
-        "category": "GAMING",
-        "date": "Dec 25 \u2022 04:58 AM"
-    },
-    {
-        "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-        "summary": "The Pope offered prayers for peace during his holiday address. A 48-hour Christmas ceasefire between Russia and Ukraine is currently in effect. Observers note the truce has largely held so far.",
-        "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "category": "GENERAL",
-        "date": "Dec 25 \u2022 04:58 AM"
-    },
-    {
-        "headline": "'We're on constant combat alert': Unease near front line as ceasefire begins",
-        "summary": "Ukrainian troops near Sumy remain heavily on edge. Soldiers stated they will instantly respond to any renewed Russian aggression. Unease persists despite the newly initiated ceasefire.",
-        "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-        "category": "GENERAL",
-        "date": "Dec 25 \u2022 04:58 AM"
-    },
-    {
-        "headline": "Royal Family to attend traditional service at Sandringham",
-        "summary": "Members of the Royal Family are participating in holiday traditions. They plan to attend the annual church service at the Sandringham estate. Crowds are expected to gather to greet the royals.",
+        "headline": "Camilla misses traditional service at Sandringham due to flu",
+        "summary": "Queen Camilla was absent from the traditional Christmas service. Buckingham Palace advised her to prioritize rest while recovering from flu. Doctors are monitoring her condition closely.",
         "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 25 \u2022 04:58 AM"
+        "date": "Dec 25 \u2022 01:09 PM"
     },
     {
-        "headline": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-        "summary": "Alex Millington-Cotes reunited with explorer Sir Ranulph Fiennes. The emotional visit followed a recent favorable court ruling. Millington-Cotes called it the best Christmas present after two years apart.",
-        "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+        "headline": "Watch: Royals attend Christmas Day church service without Queen Camilla",
+        "summary": "Members of the Royal Family gathered for their annual celebration. The traditional Christmas Day church service took place at Sandringham. Queen Camilla did not attend due to illness.",
+        "link": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 25 \u2022 04:58 AM"
+        "date": "Dec 25 \u2022 01:09 PM"
+    },
+    {
+        "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+        "summary": "A short holiday ceasefire largely held between Russia and Ukraine. Both sides reported minor violations but no major strikes. The Kremlin has rejected calls to extend the truce further.",
+        "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+        "category": "GENERAL",
+        "date": "Dec 25 \u2022 01:09 PM"
+    },
+    {
+        "headline": "UK records its mildest Christmas Day morning on record",
+        "summary": "The United Kingdom experienced unprecedented warmth this holiday season. Christmas morning broke records for mild temperatures. Meteorologists warn that additional temperature records remain at risk.",
+        "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+        "category": "GENERAL",
+        "date": "Dec 25 \u2022 01:09 PM"
     }
 ]
