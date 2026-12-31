@@ -1,58 +1,86 @@
 [
     {
         "headline": "The EPA won\u2019t pull the plug on its online archive just yet",
-        "summary": "The EPA delayed its planned December 31st closure of its public web archive. The searchable repository holds tens of thousands of historical and scientific records. Dozens of health and environmental groups successfully pushed to keep it online.",
+        "summary": "EPA delays shutting down its searchable web archive. Health and environmental groups strongly opposed the closure. Historical records remain accessible for scientists and advocates.",
         "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
         "category": "TECH",
-        "date": "Dec 31 \u2022 02:12 AM"
+        "date": "Dec 31 \u2022 11:57 AM"
     },
     {
         "headline": "Trump signs ban on prediction market gambling involving war and death",
-        "summary": "The White House announced a new ban on prediction markets offering wagers on war and death. Legislation expands restrictions on CFTC-registered platforms like Kalshi and Polymarket. Backers emphasize that betting on such tragic events violates the public interest.",
+        "summary": "New legislation targets CFTC-registered prediction platforms. Bans wagers on contracts involving war and death. Expands restrictions on public interest betting.",
         "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
         "category": "TECH",
-        "date": "Dec 31 \u2022 02:12 AM"
+        "date": "Dec 31 \u2022 11:57 AM"
     },
     {
         "headline": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-        "summary": "Snapchat agreed to a $350 million settlement with 39 US states and territories over child safety. The platform will introduce a mandatory 90-minute daily time limit for teens. New updates will also include nighttime restrictions and algorithmic feed controls.",
+        "summary": "Snapchat agrees to a $350 million multi-state settlement. Implements a 90-minute daily teen limit and nighttime restrictions. Introduces new controls over the algorithmic feed.",
         "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
         "category": "TECH",
-        "date": "Dec 31 \u2022 02:12 AM"
+        "date": "Dec 31 \u2022 11:57 AM"
     },
     {
         "headline": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
-        "summary": "The FBI is actively investigating a major cyberattack against Google. Hackers successfully stole proprietary code from two recent Gemini AI models. Google is collaborating closely with federal authorities to assess and resolve the breach.",
+        "summary": "FBI investigates a cyberattack against Google. Hackers successfully stole code from two new Gemini AI models. Google is actively collaborating with federal investigators.",
         "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
         "category": "TECH",
-        "date": "Dec 31 \u2022 02:12 AM"
+        "date": "Dec 31 \u2022 11:57 AM"
+    },
+    {
+        "headline": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+        "summary": "Michael Jai White addresses backlash from recent remarks. Actor plays musclehead Kordell Grant in GTA 6. Clarifies his personal stance on video games.",
+        "link": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+        "category": "GAMING",
+        "date": "Dec 31 \u2022 11:57 AM"
+    },
+    {
+        "headline": "India Bans Robert Eggers' Werwulf, Reportedly Due to Depictions of Satanism and Cannibalism",
+        "summary": "Indian censor board refuses certification for the film. Rejection stems from depictions of satanism and cannibalism. Robert Eggers' dark style faces international hurdles.",
+        "link": "https://www.ign.com/articles/werwulf-refused-certification-in-india",
+        "category": "GAMING",
+        "date": "Dec 31 \u2022 11:57 AM"
+    },
+    {
+        "headline": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+        "summary": "IGN interviews director Cho Yonghee about Capcom's Pragmata. Discusses the creative process behind the new hit game. Shares perspective on the character Diana's reality.",
+        "link": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+        "category": "GAMING",
+        "date": "Dec 31 \u2022 11:57 AM"
+    },
+    {
+        "headline": "The Baseus 20,000mAh 100W Power Bank With Dual USB-C Cables Drops to Just $33.29",
+        "summary": "Features high capacity and high power output. Includes convenient built-in dual USB-C cables. Price drops significantly to an affordable $33.29.",
+        "link": "https://www.ign.com/articles/baseus-20000mah-100w-power-bank-deal-december-2026",
+        "category": "GAMING",
+        "date": "Dec 31 \u2022 11:57 AM"
     },
     {
         "headline": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-        "summary": "Animation legend Nick Park and F1 star Lando Norris top the latest New Year Honours list. The prestigious list also recognizes Winter Olympians and comedian Sarah Millican. Several prominent campaigners for youth online safety were additionally honored.",
+        "summary": "Nick Park and Lando Norris recognized in the honours. Shirley Ballas joins the prestigious New Year list. Other figures like Sarah Millican also honoured.",
         "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 31 \u2022 02:12 AM"
+        "date": "Dec 31 \u2022 11:57 AM"
     },
     {
-        "headline": "Mums who pushed for online safety changes get New Year Honours",
-        "summary": "Ruth Moss, Lorin LaFave Gordon, and Kim Campbell have each been awarded MBEs. The mothers were recognized for their tireless advocacy regarding children's online safety. Their grassroots campaigns drove significant regulatory and social media changes.",
-        "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+        "headline": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+        "summary": "Massive avalanche strikes a remote Kashmir valley. At least 28 people confirmed dead in the disaster. Over 60 individuals remain missing.",
+        "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 31 \u2022 02:12 AM"
+        "date": "Dec 31 \u2022 11:57 AM"
     },
     {
-        "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-        "summary": "A temporary New Year truce has gone into effect between Ukraine and Russia. The ceasefire is scheduled to remain active until the evening of January 1st. It follows a wave of deadly airstrikes and attacks launched by both sides.",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "headline": "Trump signs legislation to ban Chinese cars from US market",
+        "summary": "Washington enacts major motor industry restrictions. Legislation aims to protect domestic jobs and national security. Marks one of the largest automotive bans in decades.",
+        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 31 \u2022 02:12 AM"
+        "date": "Dec 31 \u2022 11:57 AM"
     },
     {
-        "headline": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-        "summary": "Britain faces mounting challenges regarding its national energy security and grid reliability. Consumers are dealing with steeply rising costs and fears of potential blackouts. Experts are increasingly questioning the long-term sustainability of the current system.",
-        "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+        "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "summary": "Locals react to recent US airstrikes in Cuba. Citizens express a strong desire for improved living conditions. Uncertainty grows over the long-term impact of foreign intervention.",
+        "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 31 \u2022 02:12 AM"
+        "date": "Dec 31 \u2022 11:57 AM"
     }
 ]
