@@ -1,86 +1,58 @@
 [
     {
+        "headline": "The EPA won\u2019t pull the plug on its online archive just yet",
+        "summary": "The EPA delayed its planned December 31st closure of its public web archive. The searchable repository holds tens of thousands of historical and scientific records. Dozens of health and environmental groups successfully pushed to keep it online.",
+        "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+        "category": "TECH",
+        "date": "Dec 31 \u2022 02:12 AM"
+    },
+    {
+        "headline": "Trump signs ban on prediction market gambling involving war and death",
+        "summary": "The White House announced a new ban on prediction markets offering wagers on war and death. Legislation expands restrictions on CFTC-registered platforms like Kalshi and Polymarket. Backers emphasize that betting on such tragic events violates the public interest.",
+        "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+        "category": "TECH",
+        "date": "Dec 31 \u2022 02:12 AM"
+    },
+    {
         "headline": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-        "summary": "Snapchat agrees to a $350 million settlement with 39 US states and territories. Teens will face a mandatory 90-minute daily time limit and nighttime restrictions. New controls will also be implemented over the app's algorithmic feed.",
+        "summary": "Snapchat agreed to a $350 million settlement with 39 US states and territories over child safety. The platform will introduce a mandatory 90-minute daily time limit for teens. New updates will also include nighttime restrictions and algorithmic feed controls.",
         "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
         "category": "TECH",
-        "date": "Dec 30 \u2022 08:34 PM"
+        "date": "Dec 31 \u2022 02:12 AM"
     },
     {
         "headline": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
-        "summary": "The FBI is actively investigating a cyberattack against Google. Hackers successfully stole code from two recently released Gemini AI models. Google is closely collaborating with federal authorities to resolve the incident.",
+        "summary": "The FBI is actively investigating a major cyberattack against Google. Hackers successfully stole proprietary code from two recent Gemini AI models. Google is collaborating closely with federal authorities to assess and resolve the breach.",
         "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
         "category": "TECH",
-        "date": "Dec 30 \u2022 08:34 PM"
+        "date": "Dec 31 \u2022 02:12 AM"
     },
     {
-        "headline": "SwitchBot\u2019s new AI Art Frame made me rethink color E Ink",
-        "summary": "SwitchBot's second-generation Art Frame is changing perceptions of color E Ink displays. The device challenges the traditional notion that E Ink's palette is too muted for vibrant artwork. Hands-on testing reveals impressive visual improvements over older models.",
-        "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-        "category": "TECH",
-        "date": "Dec 30 \u2022 08:34 PM"
-    },
-    {
-        "headline": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
-        "summary": "Neoclouds renting out compute power face a tumultuous year ahead in 2027. The industry grew rapidly with heavy financial backing and chip investments from Nvidia. Nvidia's potential shift in support leaves these dependent startups vulnerable.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-        "category": "TECH",
-        "date": "Dec 30 \u2022 08:34 PM"
-    },
-    {
-        "headline": "Dexter: Resurrection Season 2 Finale Leaks Online, Producer Responds",
-        "summary": "The season finale of Dexter: Resurrection has leaked early on the internet. A show producer has publicly responded to the unexpected security breach. Fans are urged to avoid spoilers while production addresses the situation.",
-        "link": "https://www.ign.com/articles/dexter-resurrection-season-2-finale-leaks-online-producer-responds",
-        "category": "GAMING",
-        "date": "Dec 30 \u2022 08:34 PM"
-    },
-    {
-        "headline": "The XTEINK X4 Classic 4.3\" Pocket-Sized Ebook Reader Drops to Just $58 Shipped on Amazon",
-        "summary": "Amazon is offering a major discount on the ultra-portable XTEINK X4 ebook reader. The device measures an exceptionally thin 0.19 inches. It weighs less than 3 ounces while maintaining full usability for readers on the go.",
-        "link": "https://www.ign.com/articles/xteink-x4-ebook-reader-deal-december-2026",
-        "category": "GAMING",
-        "date": "Dec 30 \u2022 08:34 PM"
-    },
-    {
-        "headline": "Save $100 Off the Apple Watch Series 12 and Kickstart Your New Years Fitness Resolution",
-        "summary": "Retailers are slashing $100 off the price of the Apple Watch Series 12. The smartwatch serves as a handy tool for achieving personal health milestones. It provides a timely discount for those pursuing New Year fitness goals.",
-        "link": "https://www.ign.com/articles/apple-watch-series-12-deal-new-years-resolution-2026",
-        "category": "GAMING",
-        "date": "Dec 30 \u2022 08:34 PM"
-    },
-    {
-        "headline": "Review: A Blu-ray Box Set of Spanish Gothic Thrillers Stalks the Corridors",
-        "summary": "Severin Films has released Danza Macabra Volume Five on Blu-ray. The box set curates a collection of fascinating Spanish Gothic thrillers. The films offer a chilling and complex viewing experience for horror enthusiasts.",
-        "link": "https://www.ign.com/articles/review-a-blu-ray-box-set-of-spanish-gothic-thrillers-stalks-the-corridors",
-        "category": "GAMING",
-        "date": "Dec 30 \u2022 08:34 PM"
-    },
-    {
-        "headline": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-        "summary": "Cuban President D\u00edaz-Canel struck a defiant public tone in a recent address. The statement followed closely after a US military attack on a shipyard in Havana. The leader firmly rejected foreign pressure amidst escalating tensions.",
-        "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+        "headline": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+        "summary": "Animation legend Nick Park and F1 star Lando Norris top the latest New Year Honours list. The prestigious list also recognizes Winter Olympians and comedian Sarah Millican. Several prominent campaigners for youth online safety were additionally honored.",
+        "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 30 \u2022 08:34 PM"
+        "date": "Dec 31 \u2022 02:12 AM"
     },
     {
-        "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-        "summary": "Potential presidential contenders Vance and Rubio face a delicate political balancing act. They must manage Trump\u2019s legacy ambitions alongside a frustrated Republican base. The recent Cuba attack has heightened the stakes for their political future.",
-        "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+        "headline": "Mums who pushed for online safety changes get New Year Honours",
+        "summary": "Ruth Moss, Lorin LaFave Gordon, and Kim Campbell have each been awarded MBEs. The mothers were recognized for their tireless advocacy regarding children's online safety. Their grassroots campaigns drove significant regulatory and social media changes.",
+        "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 30 \u2022 08:34 PM"
+        "date": "Dec 31 \u2022 02:12 AM"
     },
     {
-        "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "summary": "Russia and Ukraine exchanged heavy missile and drone attacks. The violence occurred just ahead of a scheduled new year ceasefire. A large prisoner exchange between Moscow and Kyiv was also planned concurrently.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+        "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "summary": "A temporary New Year truce has gone into effect between Ukraine and Russia. The ceasefire is scheduled to remain active until the evening of January 1st. It follows a wave of deadly airstrikes and attacks launched by both sides.",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 30 \u2022 08:34 PM"
+        "date": "Dec 31 \u2022 02:12 AM"
     },
     {
-        "headline": "Watch: Ukrainians hope for respite as two-day ceasefire due to begin",
-        "summary": "Civilians in Ukraine are hoping for a brief respite from ongoing hostilities. A temporary two-day ceasefire is set to take effect for the new year. Both sides traded deadly strikes right up until the pause was scheduled to begin.",
-        "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+        "headline": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+        "summary": "Britain faces mounting challenges regarding its national energy security and grid reliability. Consumers are dealing with steeply rising costs and fears of potential blackouts. Experts are increasingly questioning the long-term sustainability of the current system.",
+        "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
         "category": "GENERAL",
-        "date": "Dec 30 \u2022 08:34 PM"
+        "date": "Dec 31 \u2022 02:12 AM"
     }
 ]
